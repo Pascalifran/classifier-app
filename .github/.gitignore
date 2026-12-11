@@ -1,0 +1,29 @@
+# ---------------------------------------------------------------------------
+# Model hasil fine-tuning — JANGAN diunggah ke GitHub.
+# model.safetensors berukuran 497 MB, sedangkan GitHub menolak berkas di atas
+# 100 MB. Model disimpan di Hugging Face Hub, bukan di repositori ini.
+# ---------------------------------------------------------------------------
+model_indobert/
+*.safetensors
+*.bin
+*.pt
+*.zip
+
+# Berkas sementara Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Berkas sementara sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rahasia aplikasi (token, repo id) — jangan pernah diunggah
+.streamlit/secrets.toml
+
+# Keluaran sementara
+hasil_klasifikasi.csv
+hasil_training/
